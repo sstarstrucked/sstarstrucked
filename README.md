@@ -14,4 +14,4 @@ readme is a big wip ok
 
            ᠃  ᠌ ᠌ minor  ::  check out the links !!  𓍢  ִ 🐚
 
-[sigh this ata guestbook ok](https://sstarstrucked.atabook.org/) [Strawpage](https://sstarz.straw.page) / [guns.lol](https://guns.lol/sstarstrucked) / [pronouns page](https://en.pronouns.page/@sstarstrucked)
+[sigh this guestbook ok?](https://sstarstrucked.atabook.org/) / [Strawpage](https://sstarz.straw.page) / [guns.lol](https://guns.lol/sstarstrucked) / [pronouns page](https://en.pronouns.page/@sstarstrucked)
