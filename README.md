@@ -12,6 +12,6 @@ readme is a big wip ok
 
              ( ❤︎ )  ——  onepiece  .  jjba  .  hermitcraft
 
-           ᠃  ᠌ ᠌ 𝗏𝖾𝗋𝗌𝖾  ::  𝗌𝗍𝖺𝗍𝗎𝗌  𓍢  ִ 🐚
+           ᠃  ᠌ ᠌ minor  ::  check out the links !!  𓍢  ִ 🐚
            
   [Strawpage](https://sstarz.straw.page) / [guns.lol](https://guns.lol/sstarstrucked) / [pronouns page](https://en.pronouns.page/@sstarstrucked)
